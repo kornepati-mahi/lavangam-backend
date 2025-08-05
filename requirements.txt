@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+mysql-connector-python==8.2.0
+PyMySQL==1.1.0
+pandas==2.1.4
+python-dotenv==1.0.0 
